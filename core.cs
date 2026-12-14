@@ -1,4 +1,5 @@
 using System;
+using bankManager;
 
 namespace bankManager
 {
@@ -23,7 +24,23 @@ namespace bankManager
                 }
                 else if(choice == "2")
                 {
-                    
+                    string name_input, name_input, password_input, password2_input;
+
+                    do
+                    {
+                        Console.Write("your name: ");
+                        name_input = Console.ReadLine();
+
+                        Console.Write("username: ");
+                        username_input = Console.ReadLine();
+
+                        Console.Write("password: ");
+                        password_input = Console.ReadLine();
+
+                        Console.Write("confirm password: ");
+                        password2_input = Console.ReadLine();
+                    }while(1);
+
                 }
             }
         }
