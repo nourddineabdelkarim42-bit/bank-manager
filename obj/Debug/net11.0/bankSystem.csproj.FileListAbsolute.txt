@@ -1,0 +1,17 @@
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.exe
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.deps.json
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.runtimeconfig.json
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.runtimeconfig.dev.json
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.dll
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\bin\Debug\net11.0\bankSystem.pdb
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.AssemblyInfoInputs.cache
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.AssemblyInfo.cs
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.csproj.CoreCompileInputs.cache
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.sourcelink.json
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.dll
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\refint\bankSystem.dll
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.pdb
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.genruntimeconfig.cache
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\ref\bankSystem.dll
+C:\Users\KHALE\Desktop\career\skills\master c#\bankSystem\obj\Debug\net11.0\bankSystem.csproj.Up2Date
