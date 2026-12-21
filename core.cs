@@ -14,12 +14,12 @@ namespace bankManager
 
             while (true)
             {
-                bool access = false;
-
                 // menu
                 Console.WriteLine(@"========= welcome to bank manager =========
 - type 1 to login or type 2 to create account
 - type 0 to exit");
+
+                bool access = false;
 
                 // choice login/signin
                 // b1: Null-safe read prevents crashes for empty input / EOF.
